@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+leituras.db
+.env
+config_local.py
+config_prod.py
